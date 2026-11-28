@@ -1,0 +1,138 @@
+screen: settings
+anchor: center
+width: 680
+height: 560
+style: card
+children:
+  - type: vstack
+    gap: 12
+    children:
+      - type: hstack
+        justify: space_between
+        children:
+          - type: label
+            text: "Graphics & World Settings"
+            typography: heading
+          - type: button
+            id: btn_settings_back
+            action: close_settings
+            label: "Done"
+            variant: primary
+            width: 110
+            height: 34
+      - type: scroll_view
+        id: settings_scroll
+        height: 410
+        gap: 10
+        children:
+          - type: dropdown
+            id: dd_graphics_quality
+            label: "Graphics Quality"
+            binding: graphics_quality
+            options: ["Low", "Medium", "High", "Max"]
+          - type: slider
+            id: sld_render_distance
+            label: "Render Distance (chunks)"
+            binding: render_distance
+            min: 4
+            max: 64
+            step: 1
+          - type: slider
+            id: sld_fov
+            label: "Field of View (deg)"
+            binding: fov_deg
+            min: 55
+            max: 105
+            step: 1
+          - type: slider
+            id: sld_mouse_sens
+            label: "Mouse Sensitivity"
+            binding: mouse_sens
+            min: 0.2
+            max: 2.5
+            step: 0.05
+          - type: slider
+            id: sld_fog_scale
+            label: "Atmosphere Haze"
+            binding: fog_scale
+            min: 0.2
+            max: 2.0
+            step: 0.05
+          - type: slider
+            id: sld_ui_scale
+            label: "UI Scale"
+            binding: ui_scale
+            min: 0.75
+            max: 1.5
+            step: 0.05
+          - type: dropdown
+            id: dd_camera_mode
+            label: "Camera Perspective"
+            binding: camera_mode
+            options: ["First Person", "Third Person (Back)", "Third Person (Front)"]
+          - type: dropdown
+            id: dd_time_speed
+            label: "Time Flow"
+            binding: time_speed
+            options: ["Paused", "1x Cozy", "4x Brisk", "16x Timelapse"]
+          - type: toggle
+            id: tgl_fly_mode
+            label: "Fly Movement [F]"
+            binding: fly_mode
+          - type: toggle
+            id: tgl_held_light
+            label: "Held Torch Illumination [L]"
+            binding: held_light
+          - type: label
+            text: "Atmosphere Time Presets"
+            typography: subheading
+          - type: hstack
+            gap: 8
+            children:
+              - type: button
+                id: btn_time_dawn
+                action: preset_dawn
+                label: "Dawn"
+                variant: secondary
+                width: 92
+                height: 32
+              - type: button
+                id: btn_time_morning
+                action: preset_morning
+                label: "Morning"
+                variant: secondary
+                width: 92
+                height: 32
+              - type: button
+                id: btn_time_noon
+                action: preset_noon
+                label: "Noon"
+                variant: secondary
+                width: 92
+                height: 32
+              - type: button
+                id: btn_time_golden
+                action: preset_golden
+                label: "Golden"
+                variant: secondary
+                width: 92
+                height: 32
+              - type: button
+                id: btn_time_dusk
+                action: preset_dusk
+                label: "Dusk"
+                variant: secondary
+                width: 92
+                height: 32
+              - type: button
+                id: btn_time_midnight
+                action: preset_midnight
+                label: "Night"
+                variant: secondary
+                width: 92
+                height: 32
+      - type: label
+        id: settings_footer
+        text: "Tip: Preset adjusts clouds, water depth reflections, chunk uploads & distance"
+        typography: small
+        align: center

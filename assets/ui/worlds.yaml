@@ -1,0 +1,66 @@
+screen: worlds
+anchor: center
+width: 760
+height: 560
+style: card
+children:
+  - type: vstack
+    gap: 12
+    children:
+      - type: hstack
+        justify: space_between
+        children:
+          - type: label
+            text: "Select or Create World"
+            typography: heading
+          - type: button
+            id: btn_worlds_back
+            action: back_home
+            label: "Back"
+            variant: secondary
+            width: 110
+            height: 34
+      - type: panel
+        style: card_inset
+        height: 92
+        children:
+          - type: hstack
+            gap: 12
+            align: center
+            children:
+              - type: vstack
+                gap: 4
+                width: 256
+                children:
+                  - type: label
+                    text: "World Name"
+                    typography: small
+                  - type: input
+                    id: input_world_name
+                    placeholder: "Hearth Valley"
+                    max_len: 32
+                    height: 34
+              - type: vstack
+                gap: 4
+                width: 224
+                children:
+                  - type: label
+                    text: "Seed (blank = random)"
+                    typography: small
+                  - type: input
+                    id: input_world_seed
+                    placeholder: "Optional seed"
+                    max_len: 24
+                    height: 34
+              - type: button
+                id: btn_create_world
+                action: create_world
+                label: "Create & Play"
+                variant: primary
+                width: 170
+                height: 38
+      - type: scroll_view
+        id: world_list_scroll
+        height: 356
+        gap: 8
+        dynamic_source: saved_worlds

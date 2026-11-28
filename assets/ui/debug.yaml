@@ -1,0 +1,27 @@
+screen: debug
+anchor: fill
+children:
+  - type: panel
+    id: dbg_left
+    anchor: top_left
+    margin: [14, 84]
+    width: 430
+    height: 256
+    style: card_inset
+    children:
+      - type: text
+        id: dbg_left_text
+        text: "{debug_left}"
+        typography: small
+  - type: panel
+    id: dbg_right
+    anchor: top_right
+    margin: [14, 70]
+    width: 420
+    height: 230
+    style: card_inset
+    children:
+      - type: text
+        id: dbg_right_text
+        text: "{debug_right}"
+        typography: small

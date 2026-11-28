@@ -1,0 +1,50 @@
+screen: home
+anchor: center
+width: 460
+height: 410
+style: card
+children:
+  - type: vstack
+    gap: 14
+    align: center
+    children:
+      - type: label
+        id: home_title
+        text: "HEARTHLIGHT"
+        typography: title
+        align: center
+      - type: label
+        id: home_subtitle
+        text: "Atmospheric Voxel World & Lighting Engine"
+        typography: caption
+        align: center
+      - type: divider
+        height: 8
+      - type: button
+        id: btn_play
+        action: open_worlds
+        label: "Play World"
+        variant: primary
+        width: 320
+        height: 46
+      - type: button
+        id: btn_settings
+        action: open_settings
+        label: "Settings"
+        variant: secondary
+        width: 320
+        height: 42
+      - type: button
+        id: btn_exit
+        action: exit_app
+        label: "Exit"
+        variant: danger
+        width: 320
+        height: 42
+      - type: spacer
+        height: 8
+      - type: text
+        id: home_hint
+        text: "F5: 1st/3rd Person  |  E: Crafting & Pack  |  T: Chat  |  F3: Telemetry"
+        typography: small
+        align: center

@@ -1,0 +1,55 @@
+screen: hud
+anchor: fill
+children:
+  - type: panel
+    id: hud_top_left
+    anchor: top_left
+    margin: [14, 14]
+    width: 470
+    height: 64
+    style: pill
+    children:
+      - type: vstack
+        gap: 3
+        children:
+          - type: label
+            id: hud_clock_line
+            text: "{hud_status}"
+            typography: caption
+          - type: label
+            id: hud_hints_line
+            text: "[F5] View  [E] Pack  [T] Chat  [F] Fly  [Esc] Menu"
+            typography: small
+  - type: panel
+    id: hud_target_pill
+    anchor: top_right
+    margin: [14, 14]
+    width: 340
+    height: 44
+    style: pill
+    children:
+      - type: label
+        id: hud_target_label
+        text: "{target_block}"
+        typography: caption
+        align: center
+  - type: vstack
+    id: hud_hotbar_wrap
+    anchor: bottom_center
+    margin: [0, 18]
+    width: 468
+    height: 82
+    gap: 4
+    align: center
+    children:
+      - type: label
+        id: hud_held_name
+        text: "{held_name}"
+        typography: caption
+        align: center
+      - type: grid
+        id: hud_hotbar
+        cols: 9
+        rows: 1
+        slot_size: 46
+        binding: hotbar

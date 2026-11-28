@@ -1,0 +1,43 @@
+screen: chat
+anchor: bottom_left
+margin: [18, 92]
+width: 620
+height: 310
+style: card
+children:
+  - type: vstack
+    gap: 8
+    children:
+      - type: hstack
+        justify: space_between
+        children:
+          - type: label
+            text: "Journal & Commands"
+            typography: subheading
+            width: 200
+          - type: label
+            text: "Try /help  /time  /camera  /fly  /quality  /seed"
+            typography: small
+            width: 360
+            align: end
+      - type: scroll_view
+        id: chat_scroll
+        height: 208
+        gap: 4
+        dynamic_source: chat_messages
+      - type: hstack
+        gap: 8
+        children:
+          - type: input
+            id: chat_input
+            placeholder: "Message or /command..."
+            max_len: 160
+            width: 506
+            height: 34
+          - type: button
+            id: btn_chat_send
+            action: send_chat
+            label: "Send"
+            variant: primary
+            width: 78
+            height: 34

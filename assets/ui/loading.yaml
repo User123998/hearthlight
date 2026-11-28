@@ -1,0 +1,30 @@
+screen: loading
+anchor: center
+width: 480
+height: 200
+style: card
+children:
+  - type: vstack
+    gap: 14
+    align: center
+    children:
+      - type: label
+        id: loading_heading
+        text: "Entering World"
+        typography: heading
+        align: center
+      - type: label
+        id: loading_world_name
+        text: "{world_name}"
+        typography: subheading
+        align: center
+      - type: progress_bar
+        id: load_progress
+        width: 400
+        height: 24
+        binding: world_load_progress
+      - type: label
+        id: loading_status
+        text: "{load_status}"
+        typography: caption
+        align: center

@@ -1,0 +1,49 @@
+screen: pause
+anchor: center
+width: 390
+height: 360
+style: card
+children:
+  - type: vstack
+    gap: 12
+    align: center
+    children:
+      - type: label
+        text: "Game Paused"
+        typography: heading
+        align: center
+      - type: label
+        id: pause_world_label
+        text: "{world_name}"
+        typography: caption
+        align: center
+      - type: divider
+        height: 6
+      - type: button
+        id: btn_resume
+        action: resume_game
+        label: "Resume"
+        variant: primary
+        width: 280
+        height: 44
+      - type: button
+        id: btn_save_world
+        action: save_world
+        label: "Save World"
+        variant: secondary
+        width: 280
+        height: 40
+      - type: button
+        id: btn_pause_settings
+        action: open_settings
+        label: "Settings"
+        variant: secondary
+        width: 280
+        height: 40
+      - type: button
+        id: btn_quit_menu
+        action: quit_to_menu
+        label: "Save & Quit to Menu"
+        variant: danger
+        width: 280
+        height: 40

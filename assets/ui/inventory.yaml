@@ -1,0 +1,108 @@
+screen: inventory
+anchor: center
+width: 860
+height: 576
+style: card
+children:
+  - type: vstack
+    gap: 12
+    children:
+      - type: hstack
+        justify: space_between
+        children:
+          - type: label
+            text: "Satchel & Hearth Crafting"
+            typography: heading
+          - type: button
+            id: btn_inv_close
+            action: close_inventory
+            label: "Close [E]"
+            variant: secondary
+            width: 110
+            height: 32
+      - type: hstack
+        gap: 16
+        children:
+          - type: panel
+            style: card_inset
+            width: 280
+            height: 484
+            children:
+              - type: vstack
+                gap: 8
+                children:
+                  - type: label
+                    text: "Recipe Book"
+                    typography: subheading
+                  - type: scroll_view
+                    id: recipe_scroll
+                    height: 428
+                    gap: 6
+                    dynamic_source: crafting_recipes
+          - type: vstack
+            gap: 12
+            width: 530
+            children:
+              - type: panel
+                style: card_inset
+                height: 202
+                children:
+                  - type: hstack
+                    gap: 18
+                    align: center
+                    children:
+                      - type: vstack
+                        gap: 6
+                        width: 150
+                        children:
+                          - type: label
+                            text: "Crafting Bench (3x3)"
+                            typography: small
+                          - type: grid
+                            id: grid_craft_3x3
+                            cols: 3
+                            rows: 3
+                            slot_size: 42
+                            binding: craft_input
+                      - type: label
+                        text: "=>"
+                        typography: heading
+                        width: 36
+                      - type: vstack
+                        gap: 6
+                        width: 90
+                        align: center
+                        children:
+                          - type: label
+                            text: "Output"
+                            typography: small
+                          - type: grid
+                            id: grid_craft_output
+                            cols: 1
+                            rows: 1
+                            slot_size: 52
+                            binding: craft_output
+              - type: vstack
+                gap: 6
+                children:
+                  - type: label
+                    text: "Explorer Pack (9x3)"
+                    typography: small
+                  - type: grid
+                    id: grid_backpack
+                    cols: 9
+                    rows: 3
+                    slot_size: 46
+                    binding: backpack
+              - type: vstack
+                gap: 6
+                children:
+                  - type: label
+                    text: "Quick Belt (1-9)"
+                    typography: small
+                  - type: grid
+                    id: grid_inv_hotbar
+                    cols: 9
+                    rows: 1
+                    slot_size: 46
+                    binding: hotbar

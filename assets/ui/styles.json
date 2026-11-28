@@ -1,0 +1,104 @@
+{
+  "theme": "twilight_observatory",
+  "metrics": {
+    "reference_width": 1280.0,
+    "reference_height": 720.0,
+    "min_scale": 0.72,
+    "max_scale": 2.25,
+    "border_width": 1.5,
+    "padding": 16.0,
+    "gap": 10.0,
+    "row_height": 38.0,
+    "slot_size": 46.0
+  },
+  "colors": {
+    "backdrop_scrim": "#060A12A6",
+    "backdrop_menu_tint": "#09101C78",
+    "panel_bg": "#0F1724ED",
+    "panel_elevated": "#182336F2",
+    "panel_inset": "#090E16EE",
+    "panel_hud": "#0C131FD2",
+    "border_wood": "#3B516EFF",
+    "border_brass": "#66C7D6FF",
+    "border_subtle": "#243348FF",
+    "text_primary": "#EFF5FBFF",
+    "text_secondary": "#A7BDD6FF",
+    "text_muted": "#677E99FF",
+    "text_gold": "#F4CA7BFF",
+    "text_error": "#EB7B85FF",
+    "text_success": "#7FD6B0FF",
+    "btn_primary": "#266862FF",
+    "btn_primary_hover": "#31827BFF",
+    "btn_primary_pressed": "#1B4E49FF",
+    "btn_secondary": "#1B2739FF",
+    "btn_secondary_hover": "#263850FF",
+    "btn_secondary_pressed": "#141D2BFF",
+    "btn_danger": "#7D313EFF",
+    "btn_danger_hover": "#9B3D4DFF",
+    "btn_danger_pressed": "#5F242EFF",
+    "accent_honey": "#66C7D6FF",
+    "accent_moss": "#5EC7BAFF",
+    "accent_ember": "#E67D89FF",
+    "slot_bg": "#0D1420EA",
+    "slot_hover": "#1A273CEE",
+    "slot_selected": "#233650F4",
+    "track_bg": "#080D15EB",
+    "scrollbar_thumb": "#3D5575FF",
+    "scrollbar_thumb_hover": "#5A7DA8FF",
+    "chat_bg": "#0A101AC8"
+  },
+  "typography": {
+    "title": { "size": 34.0, "color": "text_gold" },
+    "heading": { "size": 22.0, "color": "text_primary" },
+    "subheading": { "size": 17.0, "color": "text_gold" },
+    "body": { "size": 15.0, "color": "text_primary" },
+    "caption": { "size": 13.0, "color": "text_secondary" },
+    "small": { "size": 11.5, "color": "text_muted" }
+  },
+  "styles": {
+    "card": {
+      "bg": "panel_bg",
+      "border": "border_wood",
+      "accent": "border_brass",
+      "border_width": 1.5,
+      "padding": 20.0
+    },
+    "card_inset": {
+      "bg": "panel_inset",
+      "border": "border_subtle",
+      "border_width": 1.5,
+      "padding": 12.0
+    },
+    "pill": {
+      "bg": "panel_hud",
+      "border": "border_wood",
+      "accent": "border_brass",
+      "border_width": 1.5,
+      "padding": 10.0
+    },
+    "button_primary": {
+      "bg": "btn_primary",
+      "hover": "btn_primary_hover",
+      "pressed": "btn_primary_pressed",
+      "border": "accent_moss",
+      "text": "text_primary",
+      "height": 42.0
+    },
+    "button_secondary": {
+      "bg": "btn_secondary",
+      "hover": "btn_secondary_hover",
+      "pressed": "btn_secondary_pressed",
+      "border": "border_wood",
+      "text": "text_primary",
+      "height": 38.0
+    },
+    "button_danger": {
+      "bg": "btn_danger",
+      "hover": "btn_danger_hover",
+      "pressed": "btn_danger_pressed",
+      "border": "accent_ember",
+      "text": "text_primary",
+      "height": 38.0
+    }
+  }
+}

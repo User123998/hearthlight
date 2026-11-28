@@ -1,0 +1,29 @@
+screen: saving
+anchor: center
+width: 470
+height: 195
+style: card
+children:
+  - type: vstack
+    gap: 14
+    align: center
+    children:
+      - type: label
+        text: "Saving World"
+        typography: heading
+        align: center
+      - type: label
+        id: saving_world_name
+        text: "{world_name}"
+        typography: subheading
+        align: center
+      - type: progress_bar
+        id: save_progress
+        width: 390
+        height: 24
+        binding: world_save_progress
+      - type: label
+        id: saving_status
+        text: "{save_status}"
+        typography: caption
+        align: center
